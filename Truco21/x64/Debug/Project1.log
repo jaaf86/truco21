@@ -1,0 +1,3 @@
+﻿  Truco21.cpp
+D:\PROYECTOS VISUAL STUDIO\proyecto stl\CREAR ARCHIVO\Project1\Project1\Truco21.cpp(23,12): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  Project1.vcxproj -> D:\PROYECTOS VISUAL STUDIO\proyecto stl\CREAR ARCHIVO\Project1\x64\Debug\Project1.exe
